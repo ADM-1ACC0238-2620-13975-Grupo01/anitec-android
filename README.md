@@ -139,4 +139,4 @@ com.anitec.platform
 - English is the default UI language; Latin American Spanish (`es-419`) is selectable in the app. All user-facing text lives in `strings.xml`. 
 - Accessibility: every icon-only control has a content description; touch targets are at least 48 dp.
 
-<!-- Revision de contenido: README; ronda 2. -->
+<!-- Revision de contenido: README; ronda 3. -->
