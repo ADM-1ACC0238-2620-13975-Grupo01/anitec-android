@@ -13,7 +13,7 @@ import kotlinx.serialization.json.intOrNull
 import retrofit2.HttpException
 import java.io.IOException
 
-/** Lenient parser used only for error bodies; unknown keys are ignored. */
+/** Lenient parser dedicated to error bodies so response-shape changes do not hide the HTTP classification. */
 private val errorJson = Json { ignoreUnknownKeys = true }
 
 /**
