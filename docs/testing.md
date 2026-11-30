@@ -47,4 +47,4 @@ La segunda necesita un emulador o dispositivo. Las pruebas de interfaz leen los 
 - No hay pruebas de interfaz de los recordatorios (notificación y permiso): se verificaron a mano y su lógica tiene pruebas unitarias.
 - Las pruebas de Flutter no se tocaron.
 
-<!-- Revision de contenido: testing; ronda 4. -->
+<!-- Revision de contenido: testing; ronda 5. -->
