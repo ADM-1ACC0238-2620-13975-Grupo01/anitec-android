@@ -6,6 +6,7 @@ package com.anitec.platform.core.common
  */
 object EmailValidator {
     private const val MAX_LENGTH = 254
+    // Intentionally checks address shape rather than the full RFC grammar; the backend remains authoritative.
     private val pattern = Regex("""^[^@\s]+@[^@\s]+\.[^@\s]+$""")
 
     /** Trimmed address, or null when the field was left blank. */
