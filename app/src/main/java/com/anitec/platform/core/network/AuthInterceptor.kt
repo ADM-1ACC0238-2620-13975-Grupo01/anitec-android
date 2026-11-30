@@ -22,6 +22,7 @@ class AuthInterceptor @Inject constructor(
     private val sessionStore: SessionStore,
 ) : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
+        // Snapshot the token so a late response can only expire the session that issued the request.
         val token = sessionStore.currentToken()
         val request = chain.request().newBuilder()
             .header("Accept-Language", Locale.getDefault().language)
