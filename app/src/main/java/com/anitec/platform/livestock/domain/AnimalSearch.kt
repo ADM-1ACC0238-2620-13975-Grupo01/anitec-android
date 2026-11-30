@@ -19,6 +19,7 @@ data class AnimalView(
  * that passes the optional corral filter.
  */
 fun List<AnimalView>.filterBy(query: String, corralId: Int?): List<AnimalView> {
+    // Normalize once so every searchable field follows the same case-insensitive rule.
     val term = query.trim().lowercase()
     return filter { view ->
         val animal = view.animal
