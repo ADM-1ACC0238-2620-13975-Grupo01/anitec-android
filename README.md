@@ -1,6 +1,6 @@
 # AniTec Android
 
-<!-- Documentation review: Android app overview; pass 5. -->
+<!-- Documentation review: Android app overview; pass 6. -->
 
 Native Android client (Kotlin, Jetpack Compose) of **AniTec**, a livestock management platform for ranchers and veterinarians.
 It is the mobile counterpart of the web app (`anitec-frontend`) and consumes the same ASP.NET Core API (`anitec-backend`).
