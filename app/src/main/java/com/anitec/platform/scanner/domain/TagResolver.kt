@@ -12,6 +12,7 @@ object TagResolver {
     fun candidates(raw: String): List<String> {
         val code = raw.trim()
         if (code.isEmpty()) return emptyList()
+        // Accept links that expose the animal identifier through a conventional tag query parameter.
         val fromQuery = code.substringAfter("tag=", "").substringBefore('&')
         return listOf(code, code.substringAfterLast('/'), code.substringAfterLast(':'), fromQuery)
             .map { it.trim() }
