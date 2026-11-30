@@ -47,6 +47,7 @@ object OutboxFailures {
 /** One change made offline, waiting to be sent. [payload] is the JSON of the request body. */
 @Entity(tableName = "pending_operations")
 data class PendingOperationEntity(
+    /** Monotonic queue position; processing this order preserves dependencies between offline creations. */
     @PrimaryKey(autoGenerate = true) val seq: Long = 0,
     val kind: String,
     /** Negative id of the cached record this change created. */
