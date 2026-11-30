@@ -20,4 +20,15 @@ class ReleaseShrinkRulesTest {
             text.contains("-keep class * implements com.google.firebase.components.ComponentRegistrar { <init>(); }"),
         )
     }
+
+    @Test
+    fun serializableClassesKeepTheirSerializers() {
+        val rules = File("proguard-rules.pro").takeIf { it.exists() } ?: File("app/proguard-rules.pro")
+        val text = rules.readText().replace(Regex("""\s+"""), " ")
+        assertTrue(
+            "proguard-rules.pro must keep every @Serializable class of the app: R8 removes a response class that no " +
+                "code reads and Retrofit then fails before sending the request (release 0.3.2, \"Request access\")",
+            text.contains("-keep @kotlinx.serialization.Serializable class com.anitec.platform.** { *; }"),
+        )
+    }
 }
