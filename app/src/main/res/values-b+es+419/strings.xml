@@ -73,7 +73,7 @@
 
     <!-- Terms of Service -->
     <string name="terms_title">Términos de Servicio</string>
-    <string name="terms_intro">Al crear una cuenta de AniTec aceptas los siguientes términos. Este texto es un borrador de trabajo preparado por el equipo y debe revisarse antes de su publicación.</string>
+    <string name="terms_intro">Al crear una cuenta de AniTec aceptas los siguientes términos.</string>
     <string name="terms_section_use_title">1. Finalidad</string>
     <string name="terms_section_use_body">AniTec ayuda a ganaderos y veterinarios a registrar animales, eventos sanitarios y actividades de la finca. No reemplaza el criterio profesional veterinario.</string>
     <string name="terms_section_account_title">2. Tu cuenta</string>

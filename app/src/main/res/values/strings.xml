@@ -73,7 +73,7 @@
 
     <!-- Terms of Service -->
     <string name="terms_title">Terms of Service</string>
-    <string name="terms_intro">By creating an AniTec account you agree to the following terms. This text is a working draft prepared by the team and must be reviewed before publication.</string>
+    <string name="terms_intro">By creating an AniTec account you agree to the following terms.</string>
     <string name="terms_section_use_title">1. Purpose</string>
     <string name="terms_section_use_body">AniTec helps ranchers and veterinarians record animals, health events and farm activities. It does not replace professional veterinary judgment.</string>
     <string name="terms_section_account_title">2. Your account</string>
