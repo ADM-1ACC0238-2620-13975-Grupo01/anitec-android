@@ -62,6 +62,7 @@ class OutboxProcessor @Inject constructor(
 ) {
     private enum class Step { Next, Retry, Stop }
 
+    /** Drains the durable queue until it is empty or a recoverable/session failure interrupts the pass. */
     suspend fun run(): SyncOutcome {
         while (true) {
             // Read again each time: sending an animal rewrites the payloads of the records that depend on it.
