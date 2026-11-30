@@ -1,6 +1,6 @@
 package com.anitec.platform
 
-// Application bootstrap documentation marker.
+// Process-level bootstrap: dependency injection, locale setup, session cleanup, and offline work.
 
 import android.app.Application
 import androidx.hilt.work.HiltWorkerFactory
