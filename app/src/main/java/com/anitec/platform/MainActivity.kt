@@ -53,6 +53,7 @@ class MainActivity : AppCompatActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        // A singleTop activity receives subscription return links here instead of being recreated.
         checkoutReturns.onLink(intent.dataString)
         ReminderIntents.activityIdOf(intent)?.let(reminderTaps::onActivityOpened)
     }
