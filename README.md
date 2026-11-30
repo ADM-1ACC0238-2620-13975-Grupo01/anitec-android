@@ -85,9 +85,9 @@ $env:JAVA_HOME='C:\Program Files\Android\Android Studio\jbr'
 .\gradlew.bat assembleRelease
 ```
 
-`--stop` ends Gradle daemons that another tool (for example the VS Code Java extension) may have started with a JDK that lacks `jlink`, which makes the build fail with `jlink executable ... does not exist`. The APK is written to `app/build/outputs/apk/release/app-release.apk` (R8 is on, about 25 MB). Raise `versionCode` in `app/build.gradle.kts` before every new upload; `versionName` is the number testers see (currently 0.2.0).
+`--stop` ends Gradle daemons that another tool (for example the VS Code Java extension) may have started with a JDK that lacks `jlink`, which makes the build fail with `jlink executable ... does not exist`. The APK is written to `app/build/outputs/apk/release/app-release.apk` (R8 is on, about 25 MB). Raise `versionCode` in `app/build.gradle.kts` before every new upload; `versionName` is the number testers see (currently 0.3.1).
 
-Install it on a physical device and check that sign-in works before distributing it. The first request to Render can take about a minute because the free tier sleeps.
+Install it on a physical device and check that sign-in works before distributing it. Also open **Escanear arete** (QR icon in the top bar) with the camera permission already granted: R8 only runs in the release build, so a problem there (it closed the app in 0.3.0) never shows in `debug`. To repeat it on an emulator: `adb shell pm revoke com.anitec.platform android.permission.CAMERA`, open the app, tap the QR icon and allow the camera; the camera preview must appear. The first request to Render can take about a minute because the free tier sleeps.
 
 ### 4. Create the Firebase project and register the app (once)
 
