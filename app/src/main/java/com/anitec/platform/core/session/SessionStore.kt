@@ -45,6 +45,7 @@ class SessionStore @Inject constructor(
     /** Emits when the server rejects the stored token (HTTP 401). */
     val expired: SharedFlow<Unit> = _expired.asSharedFlow()
 
+    // Build the Tink primitive lazily to avoid opening the Android Keystore before session data is needed.
     private val aead: Aead by lazy {
         AeadConfig.register()
         AndroidKeysetManager.Builder()
