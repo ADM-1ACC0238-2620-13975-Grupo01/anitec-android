@@ -36,3 +36,5 @@ Fecha de la revisión: 23/11/2026. Dispositivo: emulador Pixel (API 37, 1080×24
 - No se recorrió TalkBack con gestos sobre cada pantalla; la comprobación de nombres, roles y estados se hizo con el árbol de accesibilidad y pruebas de Compose.
 - Pantallas del ganadero y formularios de animales, finanzas y actividades: revisadas por captura al 200 % solo en el formulario sanitario y las listas; falta la auditoría automática de esas pantallas.
 - Flutter no se revisó.
+
+<!-- Revision de contenido: accessibility-review; ronda 1. -->
