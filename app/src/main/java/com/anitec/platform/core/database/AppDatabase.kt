@@ -39,6 +39,7 @@ import javax.inject.Singleton
  *
  * Contents are always rebuildable from the API after sync; schema is exported under
  * `app/schemas` for review. Version bumps currently wipe the DB via destructive migration.
+ * Any new cached entity must be added here and to the user-data cleanup path.
  */
 @Database(
     entities = [
