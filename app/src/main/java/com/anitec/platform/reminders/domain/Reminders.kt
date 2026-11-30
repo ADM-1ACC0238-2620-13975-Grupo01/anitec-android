@@ -32,6 +32,7 @@ object ReminderPlanner {
                 val trigger = day.atTime(REMINDER_TIME).atZone(now.zone)
                 if (trigger.isAfter(now)) Reminder(activity.id, trigger.toInstant().toEpochMilli()) else null
             }
+            // Repeated cache rows must never schedule more than one notification for the same activity.
             .distinctBy { it.activityId }
             .sortedBy { it.triggerAtMillis }
 
