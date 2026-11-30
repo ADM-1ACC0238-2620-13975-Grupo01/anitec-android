@@ -2,6 +2,9 @@ package com.anitec.platform.app
 
 import kotlinx.serialization.Serializable
 
+// Typed route arguments keep navigation state serializable across process recreation.
+// A nullable entity id distinguishes a creation screen from an edition screen.
+
 // Signed-out graph
 @Serializable data object SignInRoute
 @Serializable data object SignUpRoute
