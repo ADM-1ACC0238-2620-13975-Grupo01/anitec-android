@@ -1,6 +1,6 @@
 # Pruebas automatizadas de Android
 
-<!-- Documentation review: automated testing notes; pass 6. -->
+<!-- Documentation review: automated testing notes; pass 7. -->
 
 Historia: TS-014 (automatizar pruebas de los flujos móviles críticos). Última ejecución completa: 23/11/2026.
 
