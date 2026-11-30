@@ -39,7 +39,7 @@ sealed interface AppError {
     /** HTTP 5xx. */
     data class Server(val code: Int) : AppError
 
-    /** Unexpected client-side or unmapped failure. */
+    /** Unexpected client-side or unmapped failure; [message] is diagnostic context, not localized UI copy. */
     data class Unknown(val message: String? = null) : AppError
 }
 
